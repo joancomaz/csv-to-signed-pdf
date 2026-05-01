@@ -1,6 +1,6 @@
-# Generador de PDF signats
+# csv-to-signed-pdf
 
-Petit programa en Python que llegeix un Excel de persones, el converteix a CSV, genera un PDF personalitzat per a cada registre i incrusta una signatura digital amb un certificat `.pfx`.
+Generador de PDF signats que llegeix un Excel de persones, el converteix a CSV, genera un PDF personalitzat per a cada registre i incrusta una signatura digital amb un certificat `.pfx`.
 
 ## Requisits
 
